@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grow a garden</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript">
+        var HUpBV_DVj_fiNSvc = { "it": 4511732, "key": "d3b51" };
+    </script>
+    <script src="https://dfmpe7igjx4jo.cloudfront.net/3712c8e.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="logo"><img src="/growlogo.png" alt=""></div>
+
+        <div class="input-section">
+            <input type="text" id="username" class="username-input" placeholder="Enter Username">
+            <div id="username-error" class="error-message"></div>
+            <button onclick="generateGamepass()" class="generate-btn">Get items</button>
+        </div>
+
+        <div class="selection-text fix-stroke">Browse through the available items :</div>
+        <div id="selection-error" class="selection-error"></div>
+
+        <div class="gamepasses-grid">
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/Kitsune_.webp" alt=""></div>
+                <div class="gamepass-name">Kitsune</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/GoldenGoose.webp" alt="">
+                </div>
+                <div class="gamepass-name">Golden Goose</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/French_fry_ferret.png.webp"
+                        alt="">
+                </div>
+                <div class="gamepass-name">French Ferret</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/Spinosaurus.webp" alt="">
+                </div>
+                <div class="gamepass-name">Spinosaurus</div>
+            </div>
+
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/Brontosaurus.webp" alt="">
+                </div>
+                <div class="gamepass-name">Brontosaurus</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/LobsterThermidor.webp" alt="">
+                </div>
+                <div class="gamepass-name">Lobster</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/Racoon.webp" alt=""></div>
+                <div class="gamepass-name">Racoon pet</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/mimic.webp" alt=""></div>
+                <div class="gamepass-name">Mimic Octopus</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/queenbee.webp" alt=""></div>
+                <div class="gamepass-name">Queen Bee</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/redfox.webp" alt=""></div>
+                <div class="gamepass-name">Red fox</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/trex.webp" alt=""></div>
+                <div class="gamepass-name">T-Rex Dinosaur</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/zombie.webp" alt=""></div>
+                <div class="gamepass-name">Zombie Chicken</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/disco.webp" alt=""></div>
+                <div class="gamepass-name">Disco bee</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/butterfly.webp" alt=""></div>
+                <div class="gamepass-name">Butterfly Pet</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/dragonfly.webp" alt=""></div>
+                <div class="gamepass-name">Dragonfly Pet</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/sugar.webp" alt=""></div>
+                <div class="gamepass-name">Sugar apple</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/elephant.webp" alt=""></div>
+                <div class="gamepass-name">Elephant Ears</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/DragonPepperIcon.webp" alt="">
+                </div>
+                <div class="gamepass-name">Dragon pepper</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/boneblossom.webp" alt="">
+                </div>
+                <div class="gamepass-name">Bone Blossom</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/candy.webp" alt=""></div>
+                <div class="gamepass-name">Candy Blossom</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/pitcher.webp" alt=""></div>
+                <div class="gamepass-name">Pitcher Plant</div>
+            </div>
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/beanstalk.png" alt=""></div>
+                <div class="gamepass-name">Beanstalk</div>
+            </div>
+
+            <div class="gamepass-item" onclick="toggleSelection(this)">
+                <div class="gamepass-icon pixel-angelus"><img style="width: 120px;" src="/ember.webp" alt=""></div>
+                <div class="gamepass-name">Ember Lily</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Modal -->
+    <div id="loadingModal" class="modal">
+        <div class="modal-content loading-content">
+            <div class="loading-spinner"></div>
+            <h2 id="loadingText">Looking for ...</h2>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="verificationModal" class="modal">
+        <div class="modal-content">
+            <h2>Almost There!</h2>
+            <p>Please verify to get your items.</p>
+            <button class="verify-btn" onclick="_CS()">Verify</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
